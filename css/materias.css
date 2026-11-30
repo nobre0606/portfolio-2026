@@ -120,8 +120,10 @@
 }
 
 .div-card-flex {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
   gap: 32px;
   width: 100%;
 }
@@ -130,6 +132,10 @@
    CARD EDITORIAL DE ATIVIDADE (ESTILO ERAF)
    ========================================= */
 .card-atividade {
+  flex: 0 1 345px;
+  width: 100%;
+  max-width: 100%;
+  height: fit-content;
   background-color: var(--bg-surface);
   border: 1px solid var(--border-subtle);
   border-radius: 14px;
@@ -150,6 +156,8 @@
 
 .atividade-preview {
   width: 100%;
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
   border-radius: 10px;
   overflow: hidden;
   background-color: #0e0e10;
@@ -263,7 +271,7 @@
 }
 
 @media (max-width: 600px) {
-  .div-card-flex {
-    grid-template-columns: 1fr;
+  .card-atividade {
+    flex: 1 1 100%;
   }
 }
