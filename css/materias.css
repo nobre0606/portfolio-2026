@@ -1,210 +1,230 @@
-@import url('https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700;900&display=swap');
+@import url('theme.css');
 
-body {
-  margin: 0;
-  padding: 0;
-  background-color: black;
-  font-family: 'Merriweather', serif;
-}
-
-/* HEADER */
+/* =========================================
+   HEADER / BANNER EDITORIAL DAS MATÉRIAS
+   ========================================= */
 .topo {
-  min-height: 480px;
-  background-image: url(../imagens/header-img.png);
+  position: relative;
+  min-height: 400px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding: calc(var(--nav-height) + 40px) clamp(20px, 5vw, 64px) 52px;
+  background-image:
+    radial-gradient(circle at 50% 40%, rgba(11, 11, 12, 0.3) 0%, rgba(11, 11, 12, 0.86) 75%),
+    linear-gradient(to bottom, rgba(11, 11, 12, 0.55) 0%, var(--bg-primary) 100%),
+    url(../imagens/header-img.png);
   background-position: center;
+  background-size: cover;
   background-repeat: no-repeat;
 }
 
-/* NAV */
-.barra-nav {
+.topo-conteudo {
+  max-width: var(--container-max);
   width: 100%;
-  display: flex;
-  align-items: center;
-  position: fixed;
-  top: 0;
-  z-index: 9999;
-  background-color: rgba(0, 0, 0, 0.85);
-  backdrop-filter: blur(5px);
-  padding: 10px 0;
-  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
-}
-
-.titulo-nav {
-  margin-left: 23px;
-  color: white;
-}
-
-.menu-nav {
-  display: flex;
-  margin-left: auto;
-  margin-right: 40px;
-  gap: 30px;
-}
-
-.item-menu {
-  position: relative;
-}
-
-.botao-menu {
-  background: transparent;
-  border: none;
-  color: white;
-  cursor: pointer;
-  font-size: 1.2em;
-  font-weight: bold;
-  font-family: 'Merriweather', serif;
-  padding: 10px;
-  display: inline-block;
-  transition: color 0.3s ease;
-}
-
-.botao-menu:hover {
-  color: #d1d1d1;
-}
-
-.link-menu {
-  color: white;
-  text-decoration: none;
-}
-
-/* DROPDOWN */
-.menu-drop {
-  list-style: none;
-  padding: 10px 0;
-  margin: 0;
-  display: none;
-  position: absolute;
-  top: 100%;
-  left: 0;
-  min-width: 180px;
-  background-color: rgba(15, 15, 15, 0.95);
-  border-radius: 8px;
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.6);
-  backdrop-filter: blur(5px);
-}
-
-.item-menu:hover .menu-drop {
-  display: block;
-}
-
-.menu-drop li {
-  padding: 0;
-}
-
-.menu-drop a {
-  color: white;
-  text-decoration: none;
-  display: block;
-  padding: 12px 20px;
-  transition: background-color 0.3s ease, padding-left 0.3s ease;
-}
-
-.menu-drop a:hover {
-  background-color: rgba(255, 255, 255, 0.1);
-  padding-left: 25px;
-}
-
-/* SEÇÃO PRINCIPAL */
-.secao1 {
-  color: white;
-  display: flex;
-  flex-direction: column;
-  gap: 60px;
-  padding: 40px;
-}
-
-/* TÍTULO À ESQUERDA */
-.secao1-title {
-  align-self: flex-start;
   text-align: left;
+  z-index: 2;
 }
 
-/* CARDS CENTRALIZADOS */
-.div-card-flex {
+.topo-eyebrow {
+  display: block;
+  font-family: var(--font-sans);
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+  margin-bottom: 10px;
+}
+
+.topo-titulo {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: clamp(2.8rem, 6vw, 5rem);
+  font-weight: 400;
+  line-height: 0.98;
+  color: var(--text-primary);
+}
+
+.topo-titulo em {
+  font-style: italic;
+  font-weight: 300;
+  color: var(--text-secondary);
+}
+
+/* =========================================
+   NAVEGAÇÃO DE TRIMESTRES (PÍLULAS MINIMALISTAS)
+   ========================================= */
+.botoes-trimestre {
+  max-width: var(--container-max);
+  margin: 28px auto 16px;
+  padding: 0 clamp(20px, 5vw, 64px);
   display: flex;
   flex-wrap: wrap;
-  gap: 40px;
-  justify-content: center;
-}
-
-/* CARD */
-.card-atividade {
-  width: fit-content;
-}
-
-.atividade-preview {
-  width: 360px;
-  height: 250px;
-}
-
-.atividade-title {
-  width: 360px;
-  text-align: center;
-}
-
-.atividade-descricao {
-  width: 360px;
-  text-align: center;
-  font-size: 0.85em;
-  font-weight: 300;
-  color: #aaaaaa;
-  line-height: 1.6;
-  margin-top: 4px;
-}
-
-/* NAVEGAÇÃO DE TRIMESTRES */
-.botoes-trimestre {
-  display: flex;
-  gap: 15px;
-  justify-content: center;
+  gap: 12px;
+  justify-content: flex-start;
   align-items: center;
-  padding-top: 100px;
-  margin-bottom: 20px;
 }
 
 .btn-trimestre {
-  background: rgba(255, 255, 255, 0.08);
-  color: #cccccc;
-  border: 1px solid rgba(255, 255, 255, 0.2);
-  padding: 12px 28px;
-  font-size: 1.1em;
-  font-weight: bold;
-  font-family: 'Merriweather', serif;
-  border-radius: 30px;
+  background: transparent;
+  color: var(--text-secondary);
+  border: 1px solid var(--border-subtle);
+  padding: 10px 24px;
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  border-radius: 999px;
   cursor: pointer;
-  transition: all 0.3s ease;
-  backdrop-filter: blur(5px);
+  transition: all 0.3s var(--transition-smooth);
 }
 
 .btn-trimestre:hover {
-  background: rgba(255, 255, 255, 0.2);
-  color: #ffffff;
-  transform: translateY(-2px);
-  box-shadow: 0 4px 15px rgba(255, 255, 255, 0.15);
+  color: var(--text-primary);
+  border-color: var(--border-hover);
+  background-color: rgba(255, 255, 255, 0.04);
 }
 
 .btn-trimestre.ativo {
-  background: #ffffff;
-  color: #000000;
-  border-color: #ffffff;
-  box-shadow: 0 4px 20px rgba(255, 255, 255, 0.3);
+  background-color: var(--text-primary);
+  color: var(--bg-primary);
+  border-color: var(--text-primary);
 }
 
+/* =========================================
+   SEÇÃO PRINCIPAL E GRADE DE ATIVIDADES
+   ========================================= */
+.secao1 {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  color: var(--text-primary);
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  padding: 28px clamp(20px, 5vw, 64px) 40px;
+}
+
+.secao1-title {
+  margin: 0;
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--border-subtle);
+  font-family: var(--font-serif);
+  font-size: clamp(2rem, 3.8vw, 3rem);
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  color: var(--text-primary);
+  text-align: left;
+  width: 100%;
+}
+
+.div-card-flex {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  gap: 32px;
+  width: 100%;
+}
+
+/* =========================================
+   CARD EDITORIAL DE ATIVIDADE (ESTILO ERAF)
+   ========================================= */
+.card-atividade {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: 14px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  transition: transform 0.4s var(--transition-smooth),
+              border-color 0.4s var(--transition-smooth),
+              background-color 0.4s var(--transition-smooth);
+}
+
+.card-atividade:hover {
+  transform: translateY(-4px);
+  border-color: var(--border-hover);
+  background-color: var(--bg-elevated);
+}
+
+.atividade-preview {
+  width: 100%;
+  border-radius: 10px;
+  overflow: hidden;
+  background-color: #0e0e10;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.atividade-preview > div {
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+
+.atividade-preview img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.6s var(--transition-smooth);
+}
+
+.card-atividade:hover .atividade-preview img {
+  transform: scale(1.03);
+}
+
+.atividade-title {
+  margin: 4px 0 0;
+  width: 100%;
+  text-align: left;
+  font-family: var(--font-serif);
+  font-size: 1.75rem;
+  font-weight: 400;
+  line-height: 1.15;
+  color: var(--text-primary);
+}
+
+.atividade-habilidades {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: 0.68rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.atividade-descricao {
+  margin: 0;
+  width: 100%;
+  text-align: left;
+  font-family: var(--font-sans);
+  font-size: 0.88rem;
+  font-weight: 300;
+  color: var(--text-secondary);
+  line-height: 1.7;
+}
+
+/* =========================================
+   TRANSIÇÃO DE TRIMESTRES
+   ========================================= */
 .conteudo-trimestre {
   display: none;
-  animation: fadeIn 0.4s ease-in-out;
+  animation: fadeIn 0.45s var(--transition-smooth);
 }
 
 .conteudo-trimestre.ativo {
   display: flex;
   flex-direction: column;
-  gap: 60px;
+  gap: 36px;
 }
 
 @keyframes fadeIn {
   from {
     opacity: 0;
-    transform: translateY(10px);
+    transform: translateY(12px);
   }
   to {
     opacity: 1;
@@ -212,29 +232,38 @@ body {
   }
 }
 
-/* BOTÃO GITHUB */
+/* =========================================
+   BOTÃO GITHUB
+   ========================================= */
 .btn-github {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  background-color: #1f2328;
-  color: #ffffff;
+  align-self: flex-start;
+  margin-top: auto;
+  background-color: transparent;
+  color: var(--text-primary);
   padding: 10px 22px;
-  border-radius: 25px;
+  border-radius: 999px;
   text-decoration: none;
-  font-size: 0.9em;
-  font-weight: bold;
-  transition: all 0.3s ease;
-  border: 1px solid rgba(255, 255, 255, 0.25);
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  border: 1px solid var(--border-subtle);
+  transition: all 0.3s var(--transition-smooth);
 }
 
 .btn-github:hover {
-  background-color: #383e45;
-  border-color: #ffffff;
-  color: #ffffff;
+  background-color: var(--text-primary);
+  border-color: var(--text-primary);
+  color: var(--bg-primary);
   transform: translateY(-2px);
-  box-shadow: 0 4px 15px rgba(255, 255, 255, 0.2);
 }
 
-
+@media (max-width: 600px) {
+  .div-card-flex {
+    grid-template-columns: 1fr;
+  }
+}

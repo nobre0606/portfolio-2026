@@ -3,24 +3,24 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio 2026</title>
+    <title>Portfolio 2026 — Gustavo</title>
     <link rel="stylesheet" href="css/index.css">
 </head>
 <body>
 
-<header>
+<header class="hero">
     <nav class="barra-nav">
+        <a href="index.html" class="titulo-nav">Portfolio <em>2026</em></a>
 
-        <h1 class="titulo-nav">Portfolio 2026</h1>
+        <button class="nav-toggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
 
         <div class="menu-nav">
-
             <div class="item-menu">
                 <a href="index.html" class="botao-menu link-menu">Início</a>
             </div>
 
             <div class="item-menu">
-                <button class="botao-menu">Técnico</button>
+                <button class="botao-menu" type="button">Técnico</button>
                 <ul class="menu-drop">
                     <li><a href="tecnico-1trim.html#1trim">1º Tri</a></li>
                     <li><a href="tecnico-1trim.html#2trim">2º Tri</a></li>
@@ -29,7 +29,7 @@
             </div>
 
             <div class="item-menu">
-                <button class="botao-menu">Ensino Médio</button>
+                <button class="botao-menu" type="button">Ensino Médio</button>
                 <ul class="menu-drop">
                     <li><a href="humanas.html">Humanas</a></li>
                     <li><a href="natureza.html">Natureza</a></li>
@@ -37,30 +37,129 @@
                     <li><a href="linguagens.html">Linguagens</a></li>
                 </ul>
             </div>
-
         </div>
 
+        <a href="#sobre" class="nav-cta">Sobre Mim</a>
     </nav>
+
+    <div class="hero-conteudo">
+        <span class="hero-eyebrow">Gustavo · Florianópolis · SESI SENAI</span>
+        <h1 class="hero-titulo">
+            <span class="linha-1">Conhecimento</span>
+            <span class="linha-2">em <em>Prática</em></span>
+        </h1>
+        <p class="hero-subtitulo">
+            Ensino Médio Integrado ao Técnico em Análise e Desenvolvimento de Sistemas
+        </p>
+        <a href="#sobre" class="hero-scroll">Explorar ↓</a>
+    </div>
 </header>
 
-<div class="seçao1">
+<main>
+    <section id="sobre" class="secao-sobre">
+        <div class="sobre-grid">
+            <div class="retrato-img">
+                <div class="retrato-moldura">
+                    <img src="imagens/retrato.jpg" alt="Retrato de Gustavo">
+                </div>
+                <span class="retrato-legenda">Gustavo · Nascido em 2008</span>
+            </div>
 
-    <div class="retrato-img">
-        <img src="imagens/retrato.jpg" alt="">
+            <div class="secao1-texto">
+                <span class="secao-eyebrow">01 / Sobre Mim</span>
+                <h2>Construindo futuro <em>com</em> tecnologia</h2>
+                <p>
+                    Sou estudante e desenvolvedor em formação, com interesse em tecnologia, inovação e
+                    empreendedorismo. Tenho perfil curioso e analítico, gosto de compreender problemas,
+                    explorar novas ideias e transformá-las em projetos práticos. Busco desenvolver minhas
+                    habilidades em programação, marketing e negócios, unindo pensamento estratégico,
+                    criatividade e aprendizado contínuo para criar soluções com propósito e potencial de impacto.
+                </p>
+
+                <div class="sobre-meta">
+                    <div class="meta-item">
+                        <span class="meta-label">Localização</span>
+                        <span class="meta-valor">Florianópolis, SC</span>
+                    </div>
+                    <div class="meta-item">
+                        <span class="meta-label">Formação</span>
+                        <span class="meta-valor">SESI SENAI · ADS</span>
+                    </div>
+                    <div class="meta-item">
+                        <span class="meta-label">Ano Letivo</span>
+                        <span class="meta-valor">2026</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="areas" class="secao-areas">
+        <div class="areas-header">
+            <span class="secao-eyebrow">02 / Navegação</span>
+            <h2 class="areas-titulo">Áreas do <em>Portfólio</em></h2>
+        </div>
+
+        <div class="areas-lista">
+            <a href="tecnico-1trim.html#1trim" class="area-row">
+                <span class="area-num">01</span>
+                <span class="area-nome">Curso <em>Técnico</em></span>
+                <span class="area-desc">Análise e Desenvolvimento de Sistemas</span>
+                <span class="area-seta">→</span>
+            </a>
+
+            <a href="humanas.html" class="area-row">
+                <span class="area-num">02</span>
+                <span class="area-nome">Ciências <em>Humanas</em></span>
+                <span class="area-desc">História, Geografia, Filosofia e Sociologia</span>
+                <span class="area-seta">→</span>
+            </a>
+
+            <a href="natureza.html" class="area-row">
+                <span class="area-num">03</span>
+                <span class="area-nome">Ciências da <em>Natureza</em></span>
+                <span class="area-desc">Biologia, Física e Química</span>
+                <span class="area-seta">→</span>
+            </a>
+
+            <a href="matematica.html" class="area-row">
+                <span class="area-num">04</span>
+                <span class="area-nome">Matemática</span>
+                <span class="area-desc">Raciocínio lógico e resolução de problemas</span>
+                <span class="area-seta">→</span>
+            </a>
+
+            <a href="linguagens.html" class="area-row">
+                <span class="area-num">05</span>
+                <span class="area-nome">Linguagens</span>
+                <span class="area-desc">Português, Redação, Inglês e Artes</span>
+                <span class="area-seta">→</span>
+            </a>
+        </div>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <div class="footer-inner">
+        <div>
+            <h2 class="footer-brand">Portfolio <em>2026</em></h2>
+            <p class="footer-sub">Gustavo · SESI SENAI Florianópolis</p>
+        </div>
+
+        <div class="footer-links">
+            <a href="tecnico-1trim.html#1trim">Técnico</a>
+            <a href="humanas.html">Humanas</a>
+            <a href="natureza.html">Natureza</a>
+            <a href="matematica.html">Matemática</a>
+            <a href="linguagens.html">Linguagens</a>
+        </div>
     </div>
 
-    <div class="seçao1-texto">
-        <h2>Sobre Mim</h2>
-        <p>
-            Eu me chamo Gustavo, nasci em Florianópolis em 06 de junho de 2008, onde moro até hoje.
-            Em 2013, entrei na escola da ilha, onde permaneci por 10 anos e construí amizades que
-            duram até hoje. Atualmente estudo no SESI SENAI no ensino médio integrado ao técnico
-            em Análise e Desenvolvimento de Sistemas. Escolhi o curso técnico pois acredito que
-            a programação vai contribuir para meu futuro profissional.
-        </p>
+    <div class="footer-bottom">
+        <span>© 2026 Gustavo. Todos os direitos reservados.</span>
+        <span>Desenvolvimento de Sistemas</span>
     </div>
-
-</div>
+</footer>
 
 <script src="script.js"></script>
 </body>

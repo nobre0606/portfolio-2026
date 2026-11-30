@@ -3,57 +3,102 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio 2026</title>
-    <link rel="stylesheet" href="css/cursos.css">
+    <title>Ensino Médio | Portfolio 2026</title>
+    <link rel="stylesheet" href="css/materias.css">
 </head>
 <body>
 
-<header class="header">
-    <nav class="nav">
+<header class="topo">
+    <nav class="barra-nav">
+        <a href="index.html" class="titulo-nav">Portfolio <em>2026</em></a>
 
-        <h1 class="nav__title">Portfolio 2026</h1>
+        <button class="nav-toggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
 
-        <ul class="nav__menu">
+        <div class="menu-nav">
+            <div class="item-menu">
+                <a href="index.html" class="botao-menu link-menu">Início</a>
+            </div>
 
-            <li class="nav__item">
-                <button class="nav__button">Técnico</button>
-
-                <ul class="nav__submenu">
-                    <li class="nav__submenu-item">
-                        <a href="tecnico-1trim.html#1trim" class="nav__submenu-link">1º Tri</a>
-                    </li>
-                    <li class="nav__submenu-item">
-                        <a href="tecnico-1trim.html#2trim" class="nav__submenu-link">2º Tri</a>
-                    </li>
-                    <li class="nav__submenu-item">
-                        <a href="#" class="nav__submenu-link">3º Tri</a>
-                    </li>
+            <div class="item-menu">
+                <button class="botao-menu" type="button">Técnico</button>
+                <ul class="menu-drop">
+                    <li><a href="tecnico-1trim.html#1trim">1º Tri</a></li>
+                    <li><a href="tecnico-1trim.html#2trim">2º Tri</a></li>
+                    <li><a href="#">3º Tri</a></li>
                 </ul>
-            </li>
+            </div>
 
-            <li class="nav__item">
-                <button class="nav__button">Ensino Médio</button>
-
-                <ul class="nav__submenu">
-                    <li class="nav__submenu-item">
-                        <a href="humanas.html" class="nav__submenu-link">Humanas</a>
-                    </li>
-                    <li class="nav__submenu-item">
-                        <a href="natureza.html" class="nav__submenu-link">Natureza</a>
-                    </li>
-                    <li class="nav__submenu-item">
-                        <a href="matematica.html" class="nav__submenu-link">Matemática</a>
-                    </li>
-                    <li class="nav__submenu-item">
-                        <a href="linguagens.html" class="nav__submenu-link">Linguagens</a>
-                    </li>
+            <div class="item-menu">
+                <button class="botao-menu" type="button">Ensino Médio</button>
+                <ul class="menu-drop">
+                    <li><a href="humanas.html">Humanas</a></li>
+                    <li><a href="natureza.html">Natureza</a></li>
+                    <li><a href="matematica.html">Matemática</a></li>
+                    <li><a href="linguagens.html">Linguagens</a></li>
                 </ul>
-            </li>
+            </div>
+        </div>
 
-        </ul>
-
+        <a href="index.html#sobre" class="nav-cta">Sobre Mim</a>
     </nav>
+
+    <div class="topo-conteudo">
+        <span class="topo-eyebrow">Ensino Médio · SESI SENAI</span>
+        <h1 class="topo-titulo">Áreas do <em>Conhecimento</em></h1>
+    </div>
 </header>
+
+<main class="secao1">
+    <h2 class="secao1-title">Selecione uma área</h2>
+    <div class="div-card-flex">
+        <a href="humanas.html" class="card-atividade" style="text-decoration: none;">
+            <span class="atividade-habilidades">Área 01</span>
+            <h3 class="atividade-title">Ciências Humanas</h3>
+            <p class="atividade-descricao">História, Geografia, Filosofia e Sociologia.</p>
+        </a>
+
+        <a href="natureza.html" class="card-atividade" style="text-decoration: none;">
+            <span class="atividade-habilidades">Área 02</span>
+            <h3 class="atividade-title">Ciências da Natureza</h3>
+            <p class="atividade-descricao">Biologia, Física e Química.</p>
+        </a>
+
+        <a href="matematica.html" class="card-atividade" style="text-decoration: none;">
+            <span class="atividade-habilidades">Área 03</span>
+            <h3 class="atividade-title">Matemática</h3>
+            <p class="atividade-descricao">Raciocínio lógico, estatística e resolução de problemas.</p>
+        </a>
+
+        <a href="linguagens.html" class="card-atividade" style="text-decoration: none;">
+            <span class="atividade-habilidades">Área 04</span>
+            <h3 class="atividade-title">Linguagens</h3>
+            <p class="atividade-descricao">Português, Redação, Inglês e Artes.</p>
+        </a>
+    </div>
+</main>
+
+<footer class="site-footer">
+    <div class="footer-inner">
+        <div>
+            <h2 class="footer-brand">Portfolio <em>2026</em></h2>
+            <p class="footer-sub">Gustavo · SESI SENAI Florianópolis</p>
+        </div>
+
+        <div class="footer-links">
+            <a href="index.html">Início</a>
+            <a href="tecnico-1trim.html#1trim">Técnico</a>
+            <a href="humanas.html">Humanas</a>
+            <a href="natureza.html">Natureza</a>
+            <a href="matematica.html">Matemática</a>
+            <a href="linguagens.html">Linguagens</a>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <span>© 2026 Gustavo. Todos os direitos reservados.</span>
+        <span>Desenvolvimento de Sistemas</span>
+    </div>
+</footer>
 
 <script src="script.js"></script>
 </body>
