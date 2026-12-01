@@ -34,6 +34,8 @@ html {
   scroll-behavior: smooth;
   background-color: var(--bg-primary);
   color: var(--text-primary);
+  overflow-x: clip;
+  max-width: 100%;
 }
 
 body {
@@ -46,7 +48,8 @@ body {
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  overflow-x: hidden;
+  overflow-x: clip;
+  max-width: 100%;
 }
 
 ::selection {
@@ -103,7 +106,7 @@ body {
 .titulo-nav {
   margin: 0;
   font-family: var(--font-serif);
-  font-size: 1.55rem;
+  font-size: clamp(1.25rem, 4vw, 1.55rem);
   font-weight: 500;
   letter-spacing: 0.02em;
   color: var(--text-primary);
@@ -262,12 +265,16 @@ body {
     top: var(--nav-height);
     left: 0;
     width: 100%;
+    max-height: calc(100vh - var(--nav-height));
+    max-height: calc(100svh - var(--nav-height));
+    overflow-y: auto;
     flex-direction: column;
     align-items: flex-start;
     gap: 8px;
-    padding: 24px clamp(20px, 5vw, 40px);
+    padding: 20px clamp(20px, 5vw, 40px) 28px;
     background-color: rgba(11, 11, 12, 0.97);
     backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
     border-bottom: 1px solid var(--border-subtle);
     opacity: 0;
     visibility: hidden;
